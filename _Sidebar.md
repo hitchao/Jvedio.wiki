@@ -1,12 +1,12 @@
 ## Jvedio 
-### [Jvedio 更新日志](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+### [Jvedio 更新日志](Home)
 
 ## 使用说明
 ###  [入门](Introduction_1)
-###  [运行环境](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-###  [软件设置](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-###  [工具介绍](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-###  [键盘操作](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+###  [运行环境](Introduction_2)
+###  [软件设置](Introduction_3)
+###  [工具介绍](Introduction_4)
+###  [键盘操作](Introduction_5)
 
 
 ## 外部操作
