@@ -10,7 +10,7 @@
 
 
 ## 外部操作
-###  [获取 Cookie](HowToGetCookie)
+###  [获取 Cookie](HowToGetCookies)
 ###  [有道翻译](HotToSetYoudaoTranslation)
 ###  [百度 AI](HowToSetBaiduAI)
 
