@@ -10,9 +10,9 @@
 
 
 ## 外部操作
-###  [获取 Cookie](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-###  [有道翻译](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-###  [百度 AI](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+###  [获取 Cookie](HowToGetCookie)
+###  [有道翻译](HotToSetYoudaoTranslation)
+###  [百度 AI](HowToSetBaiduAI)
 
 ## 常见问题
-### [常见问题](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+### [常见问题](Issue)
