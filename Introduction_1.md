@@ -2,7 +2,7 @@
 
 > 本教程面向刚接触 Jvedio 或者刚接触视频管理的用户
 
-如果打开提示缺少 .NET FrameWork ，请看 [运行环境](运行环境.md)
+如果打开提示缺少 .NET FrameWork ，请看 [运行环境](Introduction_2.md)
 
 ## 1、扫描本地的视频到 Jvedio 中
 
