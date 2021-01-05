@@ -1,12 +1,12 @@
 # 运行环境
 
 
->[success]  运行环境：.NET FrameWork 4.7 [点此下载](https://dotnet.microsoft.com/download/dotnet-framework)
+>运行环境：.NET FrameWork 4.7 [点此下载](https://dotnet.microsoft.com/download/dotnet-framework)
 
 
 ## 系统支持
 
->[info] 本软件在 Win10 X64 上通过测试，在虚拟机的 Win7 X64 和 Win8 X64 上测试通过
+>本软件在 Win10 X64 上通过测试，在虚拟机的 Win7 X64 和 Win8 X64 上测试通过
 
 
 |  操作系统   | 是否支持  |
