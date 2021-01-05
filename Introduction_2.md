@@ -11,10 +11,10 @@
 
 |  操作系统   | 是否支持  |
 |:----:|:----:|
-| Win XP| ![](images/错误.png)|
-| Win 7  |![](images/对2.png) |
-| Win 8  | ![](images/对2.png) |
-| Win 10  | ![](images/对2.png) |
+| Win XP| ×|
+| Win 7  |√ |
+| Win 8  | √ |
+| Win 10  | √ |
 
 
 ## 最低配置
