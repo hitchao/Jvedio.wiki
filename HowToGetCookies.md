@@ -9,7 +9,7 @@
 
 
 
-> 4. 分别点击 Network，Doc
+> 4. 分别点击 Network（弹出的界面的第一行），Doc（第2或第3行）
 
 
 
@@ -17,16 +17,14 @@
 
 
 
-> 6. 点击新出现的文件
+> 6. 这是会在下面的列表里出现一个新的文件（文件名形如：xxxxx.com），点击该文件
 
 
 
-> 7. 选择 Headers
+> 7. 选择 Headers（第一个）
 
 
-
-
-> 8. 右侧滚动到 **Request Headers** 这块，复制 coookie 内容
+> 8. 滚动到 **Request Headers** 这块，复制 coookie 内容（cookie冒号之后）
 
 
 > 8. 粘贴 cookie 到 软件中，并测试通过
