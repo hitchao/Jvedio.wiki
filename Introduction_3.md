@@ -81,7 +81,7 @@
 
 ## 7.视频处理
 
-* 前往 [微云](https://share.weiyun.com/QDVHNbfJ)  下载 ffmpeg.exe，添加该路径到软件中,或前往[FFMPEG]官网(https://github.com/BtbN/FFmpeg-Builds/releases)下载对应压缩包并解压
+* 前往 [微云](https://share.weiyun.com/QDVHNbfJ)  下载 ffmpeg.exe，添加该路径到软件中,或前往[FFMPEG官网](https://github.com/BtbN/FFmpeg-Builds/releases)下载对应压缩包并解压
 
 |     | 说明  |
 |:----:|:----:|
