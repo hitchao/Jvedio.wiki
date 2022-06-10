@@ -8,17 +8,17 @@
 
 ---
 
-【**使用教程**】： [新手入门](Introduction_1) 【下载地址】：[前往下载](https://github.com/hitchao/Jvedio/releases)
+【**使用教程**】： [新手入门](02_Beginning) 【下载地址】：[前往下载](https://github.com/hitchao/Jvedio/releases)
 
-<img src="Image/image-20220611000641061.png" alt="image-20220611000641061" style="zoom:80%;" />
-
----
-
-<img src="Image/image-20220611000712425.png" alt="image-20220611000712425" style="zoom:80%;" />
+[<img src="https://s1.ax1x.com/2022/06/11/XcZRLF.png" alt="XcZRLF.png" style="zoom:80%;" />](https://imgtu.com/i/XcZRLF)
 
 ---
 
-<img src="Image/image-20220611000757674.png" alt="image-20220611000757674" style="zoom:80%;" />
+[<img src="https://s1.ax1x.com/2022/06/11/XcZQVH.png" alt="XcZQVH.png" style="zoom:80%;" />](https://imgtu.com/i/XcZQVH)
+
+---
+
+[<img src="https://s1.ax1x.com/2022/06/11/XcZlad.png" alt="XcZlad.png" style="zoom:80%;" />](https://imgtu.com/i/XcZlad)
 
 
 # 更新日志
