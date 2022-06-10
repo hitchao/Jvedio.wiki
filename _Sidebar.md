@@ -11,8 +11,6 @@
 
 ## 外部操作
 ###  [获取 Cookie](HowToGetCookies)
-###  [有道翻译](HowToSetYoudaoTranslation)
-###  [百度 AI](HowToSetBaiduAI)
 
 ## 常见问题
 ### [常见问题](Issue)
