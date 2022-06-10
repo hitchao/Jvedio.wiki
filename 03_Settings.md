@@ -23,7 +23,7 @@
 
 3. 相对于影片路径：影片在哪，图片就在那，图片的命名规则如下图所示，./fanart 表示图片名称只要有 fanart 就能识别为海报图
 
-   <img src="Image/image-20220611010426077.png" alt="image-20220611010426077" style="zoom:80%;" />
+   [<img src="https://s1.ax1x.com/2022/06/11/XcZaqg.png" alt="XcZaqg.png" style="zoom:80%;" />](https://imgtu.com/i/XcZaqg)
 
 对于绝对路径和相对路径，图片的存储目录和图片格式如下：
 
