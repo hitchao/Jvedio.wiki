@@ -1,7 +1,7 @@
 ## Jvedio 
-### [Jvedio 更新日志](01_Home)
+### [Jvedio 说明](01_Home)
 
-## 使用说明
+## 用户文档
 ###  [入门](02_Beginning)
 ###  [运行环境](Introduction_2)
 ###  [软件设置](Introduction_3)
