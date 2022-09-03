@@ -16,3 +16,5 @@
 - [快捷键](https://github.com/hitchao/Jvedio/wiki/04_Shortcuts)
 - [信息同步获取 Headers 步骤](https://github.com/hitchao/Jvedio/wiki/05_Headers)
 - [常见问题](https://github.com/hitchao/Jvedio/wiki/06_FAQ)
+- [日志说明](https://github.com/hitchao/Jvedio/wiki/07_Log)
+- [﻿﻿﻿﻿开发者文档](https://github.com/hitchao/Jvedio/wiki/20_Developer)
