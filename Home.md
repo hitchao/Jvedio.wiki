@@ -11,3 +11,8 @@
 # 目录
 
 - [关于 Jvedio](https://github.com/hitchao/Jvedio/wiki/01_Home)
+- [新手教程](https://github.com/hitchao/Jvedio/wiki/02_Beginning)
+- [软件设置](https://github.com/hitchao/Jvedio/wiki/03_Settings)
+- [快捷键](https://github.com/hitchao/Jvedio/wiki/04_Shortcuts)
+- [信息同步获取 Headers 步骤](https://github.com/hitchao/Jvedio/wiki/05_Headers)
+- [常见问题](https://github.com/hitchao/Jvedio/wiki/06_FAQ)
