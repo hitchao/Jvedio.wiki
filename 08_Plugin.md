@@ -37,8 +37,8 @@
 ```json
 {
     "PluginMetaData": {
-        "PluginName": "【皮肤】一拳超人",		// 皮肤名称
-        "PluginType": 1,					 // 插件类型：0-信息同步，1-皮肤
+        "PluginName": "【皮肤】一拳超人",// 皮肤名称
+        "PluginType": 1,// 插件类型：0-信息同步，1-皮肤
         "Authors": [
             {
                 "Name": "SuperStudio",
@@ -60,13 +60,13 @@
     },
     "Data": {
         "Images": {
-            "Background": "./images/bg.jpg",	// 需要展示的背景照片
-            "Big": "./images/big.jpg",			// 备用
-            "Normal": "./images/default.jpg",	// 备用
-            "Small": "./images/small.jpg"		// 用于在皮肤切换列表里显示的图片
+            "Background": "./images/bg.jpg",// 需要展示的背景照片
+            "Big": "./images/big.jpg",// 备用
+            "Normal": "./images/default.jpg",// 备用
+            "Small": "./images/small.jpg"// 用于在皮肤切换列表里显示的图片
         },
-        "BgColorOpacity": 0.7,					// 下面 Colors 所有带 Background 的颜色的透明度
-        "Colors": {								// 皮肤的颜色，如果不设置，默认黑色皮肤
+        "BgColorOpacity": 0.7,// 下面 Colors 所有带 Background 的颜色的透明度
+        "Colors": {// 皮肤的颜色，如果不设置，默认黑色皮肤
             "Window.Background": "#1E1E1E",
             // ...
         }
