@@ -78,7 +78,7 @@
 
 你可以复制现有的皮肤，起个新名字，每当你修改了本地的图片、颜色等信息，点击刷新可实时同步到 Jvedio 界面上。
 
-<img src="Image/image-20220904130712482.png" alt="image-20220904130712482" style="zoom:80%;" />
+[![voOXwT.png](https://s1.ax1x.com/2022/09/04/voOXwT.png)](https://imgse.com/i/voOXwT)
 
 ## 上传自定义皮肤
 
@@ -127,7 +127,7 @@ git push origin master
 
 7. 点击 Create pull request，然后等待审核即可，审核后在 [Jvedio-Plugin](https://github.com/hitchao/Jvedio-Plugin) 会显示如下内容
 
-<img src="Image/image-20220904125106639.png" alt="image-20220904125106639" style="zoom:80%;" />
+[![voOOmV.png](https://s1.ax1x.com/2022/09/04/voOOmV.png)](https://imgse.com/i/voOOmV)
 
 8. 大概需要 3-5 分钟等待部署，部署成功后打开 Jvedio 即可显示刚才上传的皮肤
 
