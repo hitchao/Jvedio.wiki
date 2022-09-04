@@ -123,7 +123,7 @@ git push origin master
 
 6. 去到自己的 fork 的网址，点击 Contribute，再点击 Open pull request
 
-<img src="Image/image-20220904124813586.png" alt="image-20220904124813586" style="zoom:80%;" />
+[![voOqO0.png](https://s1.ax1x.com/2022/09/04/voOqO0.png)](https://imgse.com/i/voOqO0)
 
 7. 点击 Create pull request，然后等待审核即可，审核后在 [Jvedio-Plugin](https://github.com/hitchao/Jvedio-Plugin) 会显示如下内容
 
